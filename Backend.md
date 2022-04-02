@@ -20,6 +20,11 @@ curl -X POST 'http://localhost:7007/api/check-arithmetic-operation' \
 ```
 
 ### Backend Implementations:
+Backend Stacks:
+1. Laravel 9.x
+2. PHP 8.1
+3. MySQL 8.0
+
 In the backend implementation, `unit testing` and `(API) feature testing` are implemented. It can be checked in the backend directory with the below command.
 ```sh
 sail artisan test
