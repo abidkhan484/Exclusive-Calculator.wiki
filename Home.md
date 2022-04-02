@@ -12,3 +12,7 @@ There are two different `docker-compose.yml` files in the backend and frontend. 
 2. Frontend runs on the 7777 port which is the client-facing app.
 
 The backend `docker-compose.yml` file contains two different images. One for the application that has `PHP`, `Nginx` and another for the `MySQL`.
+
+#### Thought Process:
+Initially, the hexadecimal value of the `emoji_code` is inserted into the database by the [manual SQL query](https://github.com/abidkhan484/Exclusive-Calculator/tree/main/backend#insert-data-inside-database). But it is recommended to create an admin panel to manage the emoji codes.
+Then, the frontend application pulls data of operators using the [get-all-operators](https://github.com/abidkhan484/Exclusive-Calculator/wiki/Backend#backend-apis) API. And display the emoji by updating the `emoji_code` of the hexadecimal value to utf8.
